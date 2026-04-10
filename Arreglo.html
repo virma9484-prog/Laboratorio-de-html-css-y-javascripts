@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estructura Básica HTML5 con CSS Inline</title>
+    <link rel="stylesheet" href="./Style.css">
+</head>
+<body >
+    <header>
+        <h1>Mi pagina web con <b>HTML5 & CSS3</b>   <i> V 1.0 </i></h1>
+        <nav >
+            <a href="#INICIO" >INICIO</a>
+            <a href="#SERVICIOS" >SERVICIOS</a>
+            <a href="#CONTACTO" >CONTACTO</a>
+        </nav>
+    </header>
+    <main >
+        <h2 id="Hora"></h2>
+       
+        <hr>
+        <h2 > Estructura Básica usando <b>HTML5 & CSS3</b> </h2 >
+        <hr>
+        <section >
+            <h2 >
+                Ejercicio Practico
+            </h2>
+            <p class="p-margin">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+                Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+        </section>
+        <hr>
+        <article >
+            <h3 >REFACTORIZACIÓN DE CODIGO HTML & CSS</h3>
+            <ol >
+                <li >Revisa la buenas practicas de maquetación dentro del codigo HTML</li>
+                <li >Tu misión es separar el codigo CSS contenido dentro del codigo HTML con el tipo de definición inline,
+                    deberas crear las clases css correspondientes sin que el diseño se vea afectado y crear un archivo de 
+                    estilos que contenga todo el codigo CSS.
+                </li>
+        </article>
+
+        <hr>
+  <article>
+            <h3 >Bienvenido</h3>
+             <p>Esta es una introducción a HTML el lenguaje base para construir paginas web.</p>
+            <h3>Diseño Responsivo</h3>
+               <p>El diseño Responsivo en una web site significa que nuestra pagina web debera adaptarse a las dimensiones de los distintos dispositivos que existen.</p>
+               
+                <a href="https://medium.com/gitconnected/ship-faster-without-letting-your-codebase-fall-apart-7b968f48d240" target="_blank"> 
+                    <img src="https://miro.medium.com/v2/resize:fit:750/1*3y-iWJz57eG-6AF6QSXp5w.jpeg" alt="miro" height="250" width="400">
+                </a>
+                <br>
+                <p>Envíe Más Rápido Sin Dejar Que Su Codebase Se Desmorone</p>
+                <p ><i>AUTOR: <a href="https://medium.com/gitconnected/ship-faster-without-letting-your-codebase-fall-apart-7b968f48d240" target="_blank">Valeria Meneses</a></i></p>
+   </article>
+
+    <div>
+    <section  id="INICIO"  class="section1">
+        <div class="divisor1">
+            <div class="divisor2">       
+                <div class="section-card">
+                    <span>1</span>
+                    <h2>INICIO </h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    <a  href="#INICIO">Saber más</a>
+                </div>
+                <div class="section-card">
+                    <span >2</span>
+                    <h2>SERVICIOS</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. </p>
+                    <a href="#SERVICIOS">Saber más</a>
+                </div>
+                <div class="section-card">
+                    <span>3</span>
+                    <h2>CONTACTO</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. </p>
+                    <a href="#CONTACTO">Saber más</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    </div>
+    
+ 
+
+    <section id="SERVICIOS" class="servicios">
+    
+      <aside class="servicios-aside">
+        <h2 class="text-white"> Servicios</h2>
+        <p class="text-white"> Ofrecemos desarrollo web, diseño responsivo y más...   </p >
+            <hr>
+
+        <h2 class="codigo-html">Codigo HTML Embebido</h2>
+        <button type="button"> <a href="https://www.youtube.com/watch?v=5UGkOt0Mngg"  target="_blank"> Ver Video</a> 
+        </button> 
+        <h3 class="codigo-descripcion">Este link te explica como insertar codigo enbebido dentro de tu codigo html</h3>
+        
+       
+        
+
+        <hr>
+         <br>
+          <div class="tabla">
+            <h3>Esta es una tabla unicamente utilizando codigo HTML</h3>
+            <br/> 
+              <table>
+                  <thead >
+                        <tr >
+                            <th > Entidad Bancaria </th>
+                            <th > Número de cuenta </th>
+                            <th > Moneda </th>                   
+                            <th > Propietario de la cuenta</th>  
+                            <th > Monto de la cuenta</th>
+                            <th > Fecha de apertura </th>                
+                        </tr>
+                    </thead>
+                        <tbody>
+                            <tr >
+                                <td> Banpro </td>
+                                <td>109254478 </td>
+                                <td> ($) Dolares</td>
+                                <td> Marcelo Vasquez</td>
+                                <td> 500</td>
+                                <td>31/03/2024</td>
+                            </tr>
+                    </tbody>
+                </table>
+        </div>
+      </aside>
+  </section>  
+</main>  
+    <section class="section2">
+        <h2>HTML Graphics</h2>
+        <p>Ejemplo de dibujo con Canvas:</p>
+        <canvas id="myCanvas"></canvas>
+    </section>  
+  <br/>
+<aside class="contacto-wrapper">
+  <section id="CONTACTO" class="contacto">
+    <div class="contacto-container">
+      <div class="contacto-flex">
+
+            <div class="section-card contacto-card">
+                
+            
+            
+                <iframe
+                width="420"
+                height="315"
+                src="https://www.youtube.com/embed/N8V5JhasaSE"
+                allowfullscreen>
+                </iframe>
+
+
+
+
+                <br><br>
+
+                <button class="btn-black" type="button"
+                    onclick="window.open('https://youtu.be/N8V5JhasaSE?si=gWmNUqkdxSdjQO15','_blank')">
+                    Ver Video en YouTube
+                </button>
+
+                <br><br>
+
+                <h2 class="text-black">CONTACTO</h2>
+
+                <p>Deja tu correo para conocer más sobre nuestras promociones.</p>
+
+                
+                <form action="/enviar" method="POST">
+                <label for="email">Escribe tu Email:</label>
+
+                <input
+                    class="input-email"
+                    type="email"
+                    id="email"
+                    name="email"
+                    required>
+
+                <button class="btn-black" type="submit">
+                    Enviar
+                </button>
+                </form>
+
+
+        </div>
+    </div>
+  </section>
+</aside>
+
+ 
+
+    <script src="./script.js"></script>
+    <footer>
+        <p >© 2025 Todos los derechos reservados</p>
+    </footer>
+</body>
+</html>
